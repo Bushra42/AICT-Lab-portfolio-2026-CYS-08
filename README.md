@@ -1,4 +1,4 @@
-# ICT Lab Portfolio 2026
+# AICT Lab Portfolio 2026
 
 **Course:** Application of Information and Communication Technology (AICT)  
 **Program:** Cyber Security (CYS)  
@@ -7,7 +7,7 @@
 
 ## About This Portfolio
 
-Welcome to my ICT Lab Portfolio! This repository contains my practical lab work, assignments, and learning activities completed during the AICT course.
+Welcome to my AICT Lab Portfolio! This repository contains my practical lab work, assignments, and learning activities completed during the AICT course.
 
 ## Repository Contents
 
