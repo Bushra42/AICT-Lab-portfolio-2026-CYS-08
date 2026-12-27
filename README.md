@@ -1,18 +1,19 @@
 # 🌟 AICT Lab Portfolio – 2026
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Course-AICT-blue?style=for-the-badge](https://img.shields.io/badge/Course-AICT-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Program-Cyber%20Security-purple?style=for-the-badge](https://img.shields.io/badge/Program-Cyber%20Security-purple?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Academic%20Year-2026-green?style=for-the-badge](https://img.shields.io/badge/Academic%20Year-2026-green?style=for-the-badge)" /> \</p>
+![AICT](https://img.shields.io/badge/Course-AICT-blue?style=for-the-badge)
+![Cyber Security](https://img.shields.io/badge/Program-Cyber_Security-purple?style=for-the-badge)
+![2026](https://img.shields.io/badge/Academic_Year-2026-green?style=for-the-badge)
 
 ## 👩‍🎓 Student Information
 
-| **Detail**     | **Information**                                                 |
-| -------------- | --------------------------------------------------------------- |
-| Student Name   | Bushra Fatima                                                   |
-| Degree Program | BS Cyber Security                                               |
-| Semester       | 1st Semester                                                    |
-| Roll Number      | 2026-CYS-08                                                    |
-| University     | University of Engineering and Technology (UET), Lahore          |
-| Course         | Applications of Information and Communication Technology (AICT) |
-| Academic Year  | 2026                                                            |
+| **Detail** | **Information** |
+|---|---|
+| Student Name | Bushra Fatima |
+| Degree Program | BS Cyber Security |
+| Semester | 1st Semester |
+| University | University of Engineering and Technology (UET), Lahore |
+| Course | Applications of Information and Communication Technology (AICT) |
+| Academic Year | 2026 |
 
 ---
 
@@ -26,25 +27,14 @@ The purpose of this portfolio is to organize and showcase my practical work whil
 
 ## 📂 Repository Structure
 
-The repository is organized into the following categories:
-
-### 1. 📝 MS Word
-
-Contains document creation and formatting assignments.
-
+### 📝 MS Word
 - Lab Task 1
 
-### 2. 📊 MS Excel
-
-Contains spreadsheet-related practical assignments.
-
+### 📊 MS Excel
 - Lab Task 2 (i)
 - Lab Task 2 (ii)
 
-### 3. 💻 Snap Programming
-
-Contains programming exercises and practical tasks.
-
+### 💻 Snap Programming
 - Lab Task 3
 - Lab Task 4 (i)
 - Lab Task 4 (ii)
@@ -55,8 +45,6 @@ Contains programming exercises and practical tasks.
 
 ## 🛠️ Tools and Technologies
 
-The following tools were used throughout these laboratory assignments:
-
 - Microsoft Word
 - Microsoft Excel
 - Snap! Programming
@@ -66,14 +54,12 @@ The following tools were used throughout these laboratory assignments:
 
 ## 🎯 Learning Objectives
 
-Through these practical assignments, I aim to:
-
-- Develop practical computer and AICT skills.
+- Develop practical computer and ICT skills.
 - Improve document creation and formatting skills.
 - Understand spreadsheet operations using MS Excel.
 - Explore basic programming concepts using Snap!.
 - Improve logical thinking and problem-solving abilities.
-- Learn version control and repository management using Git and GitHub.
+- Learn version control using Git and GitHub.
 
 ## 🌱 My Learning Journey
 
@@ -83,16 +69,18 @@ Each assignment provides an opportunity to explore new concepts, improve my tech
 
 ## 🔄 Version Control
 
-This repository is maintained using **Git and GitHub**.
-
-Git is used to track changes, maintain assignment versions, and organize the development of this portfolio.
+This repository is maintained using **Git and GitHub** to track changes and organize assignments.
 
 ## 👩‍💻 Author
 
 **Bushra Fatima**
+
 BS Cyber Security – 1st Semester
+
 University of Engineering and Technology (UET), Lahore
 
 ---
 
-\<p align="center">   ⭐ \<b>AICT Lab Portfolio – 2026\</b> ⭐   \<br/>   \<i>Learning • Practicing • Growing\</i> \</p>
+⭐ **AICT Lab Portfolio – 2026** ⭐
+
+*Learning • Practicing • Growing*
